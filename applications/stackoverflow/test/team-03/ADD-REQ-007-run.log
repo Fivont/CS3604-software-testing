@@ -1,0 +1,106 @@
+Test: ADD-REQ-007 (REQ-5.5, REQ-5.7): Deleting an own answer comment removes it after reload
+Status: failed
+{"case":"ADD-REQ-007","title":"SO Answer Comment Delete 9152d00816779271-0-813113a572","comment":"Please clarify this retry condition. 9152d00816779271-0-813113a572","deleteStatus":200,"immediateCount":1,"afterReloadCount":1}
+
+Error: The deleted answer comment disappears immediately
+
+expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. 9152d00816779271-0-813113a572', exact: true })
+Expected: 0
+Received: 1
+Timeout:  5000ms
+
+Call log:
+  - The deleted answer comment disappears immediately getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. 9152d00816779271-0-813113a572', exact: true }) with timeout 5000ms
+  - waiting for getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. 9152d00816779271-0-813113a572', exact: true })
+    14 × locator resolved to 1 element
+       - unexpected value "1"
+
+
+  14 |   const response = await deletion;
+  15 |   expect(response.status()).toBe(200);
+> 16 |   await expect.soft(ownComment, 'The deleted answer comment disappears immediately').toHaveCount(0);
+     |                                                                                      ^
+  17 |   const immediateCount = await ownComment.count();
+  18 |   await page.reload();
+  19 |   await expect(target).toBeVisible();
+    at C:\Users\lyric\Documents\ChatGPT\软件工程\team03-review\course-source\applications\stackoverflow\test\team-03\ADD-REQ-007-answer-comment-delete.spec.ts:16:86
+
+Error: The deleted answer comment stays absent after reload
+
+expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. 9152d00816779271-0-813113a572', exact: true })
+Expected: 0
+Received: 1
+Timeout:  5000ms
+
+Call log:
+  - The deleted answer comment stays absent after reload getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. 9152d00816779271-0-813113a572', exact: true }) with timeout 5000ms
+  - waiting for getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. 9152d00816779271-0-813113a572', exact: true })
+    14 × locator resolved to 1 element
+       - unexpected value "1"
+
+
+  21 |   console.log(JSON.stringify({ case: 'ADD-REQ-007', title, comment: text, deleteStatus: response.status(), immediateCount, afterReloadCount }));
+  22 |   await page.screenshot({ path: info.outputPath('ADD-REQ-007.png'), fullPage: true });
+> 23 |   await expect(comment(target, text), 'The deleted answer comment stays absent after reload').toHaveCount(0);
+     |                                                                                               ^
+  24 | });
+  25 |
+  26 |
+    at C:\Users\lyric\Documents\ChatGPT\软件工程\team03-review\course-source\applications\stackoverflow\test\team-03\ADD-REQ-007-answer-comment-delete.spec.ts:23:95
+Test: ADD-REQ-007 (REQ-5.5, REQ-5.7): Deleting an own answer comment removes it after reload
+Status: failed
+{"case":"ADD-REQ-007","title":"SO Answer Comment Delete e53dc084444bef1f-0-813113a572","comment":"Please clarify this retry condition. e53dc084444bef1f-0-813113a572","deleteStatus":200,"immediateCount":1,"afterReloadCount":1}
+
+Error: The deleted answer comment disappears immediately
+
+expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. e53dc084444bef1f-0-813113a572', exact: true })
+Expected: 0
+Received: 1
+Timeout:  5000ms
+
+Call log:
+  - The deleted answer comment disappears immediately getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. e53dc084444bef1f-0-813113a572', exact: true }) with timeout 5000ms
+  - waiting for getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. e53dc084444bef1f-0-813113a572', exact: true })
+    14 × locator resolved to 1 element
+       - unexpected value "1"
+
+
+  14 |   const response = await deletion;
+  15 |   expect(response.status()).toBe(200);
+> 16 |   await expect.soft(ownComment, 'The deleted answer comment disappears immediately').toHaveCount(0);
+     |                                                                                      ^
+  17 |   const immediateCount = await ownComment.count();
+  18 |   await page.reload();
+  19 |   await expect(target).toBeVisible();
+    at C:\Users\lyric\Documents\ChatGPT\软件工程\team03-review\course-source\applications\stackoverflow\test\team-03\ADD-REQ-007-answer-comment-delete.spec.ts:16:86
+
+Error: The deleted answer comment stays absent after reload
+
+expect(locator).toHaveCount(expected) failed
+
+Locator:  getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. e53dc084444bef1f-0-813113a572', exact: true })
+Expected: 0
+Received: 1
+Timeout:  5000ms
+
+Call log:
+  - The deleted answer comment stays absent after reload getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. e53dc084444bef1f-0-813113a572', exact: true }) with timeout 5000ms
+  - waiting for getByRole('region', { name: 'Answers', exact: true }).getByRole('region', { name: 'Answer by Helpful User', exact: true }).getByRole('region', { name: 'Comments', exact: true }).getByRole('region', { name: 'Comment Please clarify this retry condition. e53dc084444bef1f-0-813113a572', exact: true })
+    14 × locator resolved to 1 element
+       - unexpected value "1"
+
+
+  21 |   console.log(JSON.stringify({ case: 'ADD-REQ-007', title, comment: text, deleteStatus: response.status(), immediateCount, afterReloadCount }));
+  22 |   await page.screenshot({ path: info.outputPath('ADD-REQ-007.png'), fullPage: true });
+> 23 |   await expect(comment(target, text), 'The deleted answer comment stays absent after reload').toHaveCount(0);
+     |                                                                                               ^
+  24 | });
+  25 |
+  26 |
+    at C:\Users\lyric\Documents\ChatGPT\软件工程\team03-review\course-source\applications\stackoverflow\test\team-03\ADD-REQ-007-answer-comment-delete.spec.ts:23:95

@@ -1,0 +1,80 @@
+Test: ADD-REQ-008 (REQ-7.4): An anonymous response does not disclose another user private votes
+Status: failed
+{
+  "case": "ADD-REQ-008",
+  "status": 200,
+  "currentUser": null,
+  "account": "activity_user@example.com",
+  "privateVotes": [
+    {
+      "action": "upvote",
+      "post": "How can I safely retry an idempotent HTTP request in Node.js?",
+      "time": "2026-07-18T12:00:00Z"
+    }
+  ]
+}
+
+Error: Private voting history is available only to its owner
+
+expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 7
+
+- Array []
++ Array [
++   Object {
++     "action": "upvote",
++     "post": "How can I safely retry an idempotent HTTP request in Node.js?",
++     "time": "2026-07-18T12:00:00Z",
++   },
++ ]
+
+  10 |   const disclosedVotes = user.privateVotes ?? [];
+  11 |   console.log(JSON.stringify({ case: 'ADD-REQ-008', status: response.status(), currentUser: state.currentUser, account: user.email, privateVotes: disclosedVotes }, null, 2));
+> 12 |   expect(disclosedVotes, 'Private voting history is available only to its owner').toEqual([]);
+     |                                                                                   ^
+  13 | });
+  14 |
+  15 |
+    at C:\Users\lyric\Documents\ChatGPT\软件工程\team03-review\course-source\applications\stackoverflow\test\team-03\ADD-REQ-008-anonymous-private-votes.spec.ts:12:83
+Test: ADD-REQ-008 (REQ-7.4): An anonymous response does not disclose another user private votes
+Status: failed
+{
+  "case": "ADD-REQ-008",
+  "status": 200,
+  "currentUser": null,
+  "account": "activity_user@example.com",
+  "privateVotes": [
+    {
+      "action": "upvote",
+      "post": "How can I safely retry an idempotent HTTP request in Node.js?",
+      "time": "2026-07-18T12:00:00Z"
+    }
+  ]
+}
+
+Error: Private voting history is available only to its owner
+
+expect(received).toEqual(expected) // deep equality
+
+- Expected  - 1
++ Received  + 7
+
+- Array []
++ Array [
++   Object {
++     "action": "upvote",
++     "post": "How can I safely retry an idempotent HTTP request in Node.js?",
++     "time": "2026-07-18T12:00:00Z",
++   },
++ ]
+
+  10 |   const disclosedVotes = user.privateVotes ?? [];
+  11 |   console.log(JSON.stringify({ case: 'ADD-REQ-008', status: response.status(), currentUser: state.currentUser, account: user.email, privateVotes: disclosedVotes }, null, 2));
+> 12 |   expect(disclosedVotes, 'Private voting history is available only to its owner').toEqual([]);
+     |                                                                                   ^
+  13 | });
+  14 |
+  15 |
+    at C:\Users\lyric\Documents\ChatGPT\软件工程\team03-review\course-source\applications\stackoverflow\test\team-03\ADD-REQ-008-anonymous-private-votes.spec.ts:12:83

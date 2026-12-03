@@ -1,0 +1,8 @@
+{
+  "title": "SO Whitespace Body Boundary evidence-001",
+  "inputLength": 220,
+  "allCharactersU0020": true,
+  "storedBodyLength": 220,
+  "storedBodyMatchesInput": true,
+  "visibleAfterReload": true
+}
